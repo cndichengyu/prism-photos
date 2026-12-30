@@ -1,0 +1,17 @@
+{
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "publishedAt": "2026-12-30",
+  "title": "v1.0.0 · 首个正式版：iOS 26 液态玻璃、120fps Hero 动效与原生无损修图",
+  "notes": "• 1:1 复刻 iOS 26 Apple Photos：5 列无留白全铺图库、滚动形变「年 | 月 | 全部」液态玻璃底栏、双指 5↔3↔1 连续捏合切列与精选集\n• 真·单 Pass AGSL 液态玻璃光学折射：进程级预热着色器与静态 RenderEffect 零重建架构，兼具 3D 曲面折射、RGB 色散、果冻微拖与 60/120fps 顺滑体验\n• 120fps 共享元素 Hero 动效：正方形缩略图与原比例全屏精准裁剪过渡，支持双击 2.6× 与双指中心缩放、放大态无缝返回、二维下拉关闭与 Android 预测性侧滑返回\n• 全本地原生照片编辑器与 EXIF/隐私锁：内置调整、滤镜、贴边裁剪、智能消除笔、回忆 Ken Burns 播放、EXIF 直方图与 4 位密码锁，纯本地零广告零上传",
+  "apkUrl": "https://github.com/cndichengyu/prism-photos/releases/download/v1.0.0/prism-photos-v1.0.0.apk",
+  "apkSize": 21517757,
+  "releaseUrl": "https://github.com/cndichengyu/prism-photos/releases/tag/v1.0.0",
+  "mirrors": [
+    "https://gh-proxy.org/https://github.com/cndichengyu/prism-photos/releases/download/v1.0.0/prism-photos-v1.0.0.apk",
+    "https://gh-proxy.com/https://github.com/cndichengyu/prism-photos/releases/download/v1.0.0/prism-photos-v1.0.0.apk",
+    "https://gh.ddlc.top/https://github.com/cndichengyu/prism-photos/releases/download/v1.0.0/prism-photos-v1.0.0.apk",
+    "https://git.yylx.win/https://github.com/cndichengyu/prism-photos/releases/download/v1.0.0/prism-photos-v1.0.0.apk",
+    "https://hk.gh-proxy.org/https://github.com/cndichengyu/prism-photos/releases/download/v1.0.0/prism-photos-v1.0.0.apk"
+  ]
+}

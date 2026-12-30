@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="108" height="108">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F5F5F7"/>
+    </linearGradient>
+    <path id="petal" d="M54,18 C61.2,18 65.8,23.6 65.8,33.2 C65.8,42.8 61.2,50.2 54,50.2 C46.8,50.2 42.2,42.8 42.2,33.2 C42.2,23.6 46.8,18 54,18 Z"/>
+  </defs>
+  <rect x="2" y="2" width="104" height="104" rx="24" fill="url(#bg)" stroke="rgba(17,17,20,0.08)" stroke-width="1.5"/>
+  <g style="mix-blend-mode:multiply">
+    <use href="#petal" fill="#FF9500" fill-opacity="0.88" transform="rotate(0 54 54)"/>
+    <use href="#petal" fill="#FFCC00" fill-opacity="0.88" transform="rotate(45 54 54)"/>
+    <use href="#petal" fill="#7ED321" fill-opacity="0.86" transform="rotate(90 54 54)"/>
+    <use href="#petal" fill="#30D158" fill-opacity="0.84" transform="rotate(135 54 54)"/>
+    <use href="#petal" fill="#007AFF" fill-opacity="0.86" transform="rotate(180 54 54)"/>
+    <use href="#petal" fill="#5856D6" fill-opacity="0.84" transform="rotate(225 54 54)"/>
+    <use href="#petal" fill="#AF52DE" fill-opacity="0.84" transform="rotate(270 54 54)"/>
+    <use href="#petal" fill="#FF3B30" fill-opacity="0.86" transform="rotate(315 54 54)"/>
+  </g>
+  <circle cx="54" cy="54" r="6" fill="#FFFFFF" fill-opacity="0.28"/>
+</svg>
